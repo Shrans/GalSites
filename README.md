@@ -66,6 +66,7 @@
 | 小鳥遊暁の会员制餐厅 | https://t-satoru.top/                  | -                                                                                               | 仅移动端资源           |
 | 柚盒                 | https://yohe.one/                      | -                                                                                               | 需回复                 |
 | 缘汐馆               | https://yxggal.top/                    | -                                                                                               | -                      |
+| 云推 Gal             | https://galrun.com/                    | -                                                                                               | 网页直玩 \| 全平台直链 |
 | 真红小站             | https://shinnku.com/                   | [GitHub](https://github.com/shinnku-nikaidou/upset-gal-web)                                     | -                      |
 | 梓澪の妙妙屋         | https://gal.games/                     | [地址发布页](https://www.galfor.you/)                                                           | -                      |
 | 紫缘社               | https://galzy.moe/                     | [地址发布页](https://galzy.top/) \| [网盘页面](https://list.galzy.moe/)                         | -                      |
