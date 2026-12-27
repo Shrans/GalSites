@@ -55,6 +55,7 @@
 | 次元茶馆             | https://www.cycg.xyz/                  | [网盘页面](https://pan.cycg.xyz/)                                                               | 需登录 \| 需回复       |
 | 稻荷GAL              | https://inarigal.com/                  | -                                                                                               | -                      |
 | 宮代千紗             | https://gdqs.org/                      | -                                                                                               | 需登录                 |
+| 黄油库               | https://huangyouku.com/galgame/        | -                                                                                               | 安卓直装               |
 | 玖黎ACG              | https://jiuliacg.com/                  | [地址发布页](https://sway.cloud.microsoft/L6OGGYK2QQd7Z7Od?ref=Link)                            | 需登录 \| 需回复       |
 | 鲲Galgame            | https://www.kungal.com/                | [地址发布页](https://nav.kungal.org/) \| [GitHub](https://github.com/KUN1007/kun-galgame-nuxt3) | -                      |
 | 量子ACG              | https://lzacg.cc/                      | -                                                                                               | -                      |
